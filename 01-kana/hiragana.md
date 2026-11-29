@@ -45,7 +45,7 @@
 | long vowels are spelled out | おかあさん okaasan, がっこう gakkou, とけい tokei |
 | は as particle = wa | きょうは kyou wa |
 | へ as particle = e | がっこうへ gakkou e |
-| を = o (particle only) | ほんを ho n o |
+| を = o (particle only) | ほんを hon o |
 
 Why it matters: the **kanji-reading** questions in the vocab section test exactly these
 details: long vs short vowel (しゅうかん vs しゅかん), small っ (けっか vs けか),

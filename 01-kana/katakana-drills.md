@@ -31,7 +31,7 @@ Read each aloud, write romaji, then guess the English. Answers are at the bottom
 ## Drill 5: confusable letters on purpose
 
 1. シーツ  vs  ツール
-2. ソース  vs  ンー? (trick: ン never starts a word)
+2. ソース  vs  ペン  (ソ starts words; ン never does)
 3. セット  vs  スーツ
 4. ケース  vs  クラス
 5. ユーザー vs  コース
@@ -50,6 +50,6 @@ Drill 4: miitingu (meeting), purinto (handout), kopii (copy), messeeji (message)
 saabisu (service), ibento (event), kyanseru (cancel), chekku (check),
 sutaffu (staff), panfuretto (pamphlet).
 
-Drill 5: shiitsu (sheets) / tsuuru (tool); soosu (sauce) - ン cannot start a word;
+Drill 5: shiitsu (sheets) / tsuuru (tool); soosu (sauce) / pen (pen);
 setto (set) / suutsu (suit); keesu (case) / kurasu (class); yuuzaa (user) / koosu (course);
 masuku (mask) / muudo (mood); chiimu (team) / teema (theme).
