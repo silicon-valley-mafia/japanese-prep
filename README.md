@@ -1,7 +1,7 @@
-# jlpt-prep
+# japanese-prep
 
-Personal JLPT preparation workspace. Started as a 7-day sprint for **JLPT N3 (2026-12-06)**,
-kept reusable for **N2** afterwards.
+Personal Japanese / JLPT preparation workspace. Started as a 7-day sprint for **JLPT N3 (2026-12-06)**,
+kept reusable for **N2** afterwards. (Repo was briefly named `jlpt-prep`.)
 
 The profile this repo is built around: strong listening and conversation (anime-level,
 mostly no subtitles), but **reading/literacy is the bottleneck**. So the material here is
