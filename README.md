@@ -21,10 +21,10 @@ script-first: kana, kanji *recognition*, and grammar/vocab shown in real script.
 | `STRATEGY.md` | Pass rules, paper layout, section targets |
 | `PROGRESS.md` | Dated log of diagnostics, drills, mocks (append-only) |
 | `01-kana/` | Katakana + hiragana charts, confusables, drills |
-| `02-kanji/` | Kanji in batches, learned through words (83 so far) |
-| `03-grammar/` | N3 core grammar patterns in script (30) |
+| `02-kanji/` | Kanji in 5 batches, learned through words (140) |
+| `03-grammar/` | 30 core N3 patterns + the five vocab question types |
 | `04-reading/` | Reading playbook |
-| `05-mocks/` | Mock test results + error review *(Day 6)* |
+| `05-mocks/` | Mock result log + error-review template |
 
 ## Rules for this repo
 
