@@ -1,0 +1,29 @@
+name: check
+
+# On every push / PR: kanji tables parse, no duplicate kanji across batches,
+# drill answer keys not skewed to one option, and the quiz generator still runs.
+on:
+  push:
+    paths:
+      - "02-kanji/**"
+      - "03-grammar/**"
+      - "tools/**"
+      - ".github/workflows/**"
+  pull_request: {}
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Repo checks
+        run: python tools/check/check_repo.py
+      - name: Quiz generator dry run
+        run: python tools/quiz/make_quiz.py 2026-12-01 && head -20 quizzes/TODAY.md
