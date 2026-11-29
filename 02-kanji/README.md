@@ -3,8 +3,11 @@
 Recognition only. Learn each kanji **through its words**: the word is what appears in the
 exam, and the sound of a known word lets listening intuition do the rest.
 
-Batches are ordered by usefulness for N3 reading, roughly 25-30 kanji each.
+| Batch | Theme | Count | Running total | Day | Status |
+|---|---|---|---|---|---|
+| [01](n3-batch-01.md) | everyday core | 30 | 30 | 2026-11-29 | in progress |
+| [02](n3-batch-02.md) | time and place | 25 | 55 | 2026-11-30 | ready |
+| [03](n3-batch-03.md) | notices, workplace | 28 | 83 | 2026-11-30 | ready |
 
-| Batch | Count | Day | Status |
-|---|---|---|---|
-| [01](n3-batch-01.md) | 30 | 2026-11-29 | in progress |
+Method per batch: read the word column aloud twice -> cover it -> self-test line ->
+reading check sentence -> come back to it next day before the new batch.

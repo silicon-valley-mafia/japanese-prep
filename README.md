@@ -7,18 +7,24 @@ The profile this repo is built around: strong listening and conversation (anime-
 mostly no subtitles), but **reading/literacy is the bottleneck**. So the material here is
 script-first: kana, kanji *recognition*, and grammar/vocab shown in real script.
 
+## Start here
+
+1. [01-kana/day1-lesson1-katakana.md](01-kana/day1-lesson1-katakana.md) - today's lesson
+2. [01-kana/katakana-drills.md](01-kana/katakana-drills.md) - drills 3-5
+3. [02-kanji/README.md](02-kanji/README.md) - kanji batches
+
 ## Layout
 
 | Path | What |
 |---|---|
 | `PLAN-N3.md` | Day-by-day N3 sprint plan |
-| `STRATEGY.md` | Pass rules, section strategy, guessing rules |
+| `STRATEGY.md` | Pass rules, paper layout, section targets |
 | `PROGRESS.md` | Dated log of diagnostics, drills, mocks (append-only) |
-| `01-kana/` | Katakana chart, confusable pairs, drills |
-| `02-kanji/` | Kanji in frequency batches, learned through words |
-| `03-grammar/` | N3 grammar patterns *(coming, Day 3)* |
-| `04-reading/` | Reading strategy + practice notes *(coming, Day 5)* |
-| `05-mocks/` | Mock test results + error review *(coming, Day 6)* |
+| `01-kana/` | Katakana + hiragana charts, confusables, drills |
+| `02-kanji/` | Kanji in batches, learned through words (83 so far) |
+| `03-grammar/` | N3 core grammar patterns in script (30) |
+| `04-reading/` | Reading playbook |
+| `05-mocks/` | Mock test results + error review *(Day 6)* |
 
 ## Rules for this repo
 
