@@ -2,10 +2,13 @@ name: daily-quiz
 
 # Every morning at 06:00 IST (00:30 UTC) build a fresh 20-word kanji quiz from the
 # batch tables and commit it to quizzes/<date>.md + quizzes/TODAY.md.
+# Manual: Actions tab -> daily-quiz -> Run workflow, or repository_dispatch type "quiz".
 on:
   schedule:
     - cron: "30 0 * * *"
   workflow_dispatch: {}
+  repository_dispatch:
+    types: [quiz]
 
 permissions:
   contents: write
