@@ -15,7 +15,7 @@ listening task questions hinge on these. The irregular readings are the trap.
 | 土曜日 | どようび | Sat |
 | 日曜日 | にちようび | Sun |
 
-On notices they shrink to one kanji in brackets: 12月6日（土） = Sat 6 Dec. (That's your exam day.)
+On notices they shrink to one kanji in brackets: 12月6日（日） = Sun 6 Dec. (That's your exam day.)
 
 ## Dates of the month (irregular ones in bold)
 
