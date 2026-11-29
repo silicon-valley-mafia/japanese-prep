@@ -28,11 +28,14 @@ def load_words():
             if len(cells) < 4 or not cells[0].isdigit():
                 continue
             for m in ENTRY.finditer(cells[3]):
-                w, r, meaning = m.group(1), m.group(2), (m.group(3) or cells[2])
+                w, r, own = m.group(1), m.group(2), m.group(3)
                 if not KANJI.search(w) or w in seen:
                     continue
                 seen.add(w)
-                words.append((w, r, meaning, batch))
+                # own=None: the table gave no gloss for this word; show the head kanji's
+                # meaning as a hint instead of pretending it is the word's meaning.
+                meaning = own if own else f"(has {cells[1]} = {cells[2]})"
+                words.append((w, r, meaning, batch, bool(own)))
     return words
 
 
@@ -41,8 +44,10 @@ def build(day):
     if len(words) < 20:
         sys.exit(f"only {len(words)} words parsed - table format changed?")
     rng = random.Random(day.isoformat())
-    pick = rng.sample(words, 20)
-    read, recall = pick[:12], pick[12:]
+    # Part B needs a real gloss, so draw it only from words that have their own meaning.
+    recall = rng.sample([w for w in words if w[4]], 8)
+    read = rng.sample([w for w in words if w not in recall], 12)
+    pick = read + recall
     left = (EXAM - day).days
     if left > 0:
         head = f"**{left} day{'s' if left != 1 else ''} to JLPT N3 (2026-12-06).**"
@@ -54,14 +59,14 @@ def build(day):
            f"Pool: {len(words)} words from {len(set(w[3] for w in words))} batches. "
            "Say each answer **aloud** before opening the answers.", "",
            "## A. Read it (write the hiragana)", ""]
-    for i, (w, r, m, b) in enumerate(read, 1):
+    for i, (w, r, m, b, _) in enumerate(read, 1):
         out.append(f"{i}. {w}")
     out += ["", "## B. Which word? (meaning + reading -> picture the kanji)", ""]
-    for i, (w, r, m, b) in enumerate(recall, 13):
+    for i, (w, r, m, b, _) in enumerate(recall, 13):
         out.append(f"{i}. {m} - {r}")
     out += ["", "<details><summary>Answers</summary>", "", "| # | Word | Reading | Meaning | Batch |",
             "|---|---|---|---|---|"]
-    for i, (w, r, m, b) in enumerate(pick, 1):
+    for i, (w, r, m, b, _) in enumerate(pick, 1):
         out.append(f"| {i} | {w} | {r} | {m} | {b} |")
     out += ["", "</details>", "",
             "Score yourself out of 20 and tell the coach (it goes in PROGRESS.md).", ""]
