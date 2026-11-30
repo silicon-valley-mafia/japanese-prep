@@ -1,59 +1,59 @@
-# Daily kanji quiz - 2026-11-29
+# Daily kanji quiz - 2026-11-30
 
-**7 days to JLPT N3 (2026-12-06).**
+**6 days to JLPT N3 (2026-12-06).**
 
 Pool: 244 words from 6 batches. Say each answer **aloud** before opening the answers.
 
 ## A. Read it (write the hiragana)
 
-1. 東京
-2. 家族
-3. 明日
-4. 洗濯
-5. 毎日
-6. 決まる
-7. 食べる
-8. 走る
-9. 社長
-10. 家
-11. 続く
-12. 今
+1. 東
+2. 半分
+3. 高い
+4. 予定
+5. 動く
+6. 名前
+7. 出る
+8. 別
+9. 有名
+10. 届く
+11. 利用
+12. 毎朝
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. caution - ちゅうい
-14. say - いう
-15. university - だいがく
-16. opinion - いけん
-17. country - くに
-18. time, hours - じかん
-19. inside, middle - なか
-20. office worker - かいしゃいん
+13. change - へんこう
+14. for the first time - はじめて
+15. live - すむ
+16. look up, check - しらべる
+17. problem - もんだい
+18. illness - びょうき
+19. sales counter - うりば
+20. lend - かす
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 東京 | とうきょう | east | 02 |
-| 2 | 家族 | かぞく | family | 05 |
-| 3 | 明日 | あした | bright | 04 |
-| 4 | 洗濯 | せんたく | laundry | 06 |
-| 5 | 毎日 | まいにち | every day | 01 |
-| 6 | 決まる | きまる | be decided | 06 |
-| 7 | 食べる | たべる | eat | 01 |
-| 8 | 走る | はしる | run | 06 |
-| 9 | 社長 | しゃちょう | company president | 04 |
-| 10 | 家 | いえ | house | 05 |
-| 11 | 続く | つづく | continue | 06 |
-| 12 | 今 | いま | now | 02 |
-| 13 | 注意 | ちゅうい | caution | 03 |
-| 14 | 言う | いう | say | 01 |
-| 15 | 大学 | だいがく | university | 01 |
-| 16 | 意見 | いけん | opinion | 01 |
-| 17 | 国 | くに | country | 02 |
-| 18 | 時間 | じかん | time, hours | 01 |
-| 19 | 中 | なか | inside, middle | 02 |
-| 20 | 会社員 | かいしゃいん | office worker | 05 |
+| 1 | 東 | ひがし | (has 東 = east) | 02 |
+| 2 | 半分 | はんぶん | (has 半 = half) | 02 |
+| 3 | 高い | たかい | (has 高 = high, expensive) | 04 |
+| 4 | 予定 | よてい | plan | 03 |
+| 5 | 動く | うごく | move | 06 |
+| 6 | 名前 | なまえ | (has 前 = before, front) | 02 |
+| 7 | 出る | でる | (has 出 = exit, go out) | 01 |
+| 8 | 別 | べつ | another | 04 |
+| 9 | 有名 | ゆうめい | famous | 02 |
+| 10 | 届く | とどく | arrive | 03 |
+| 11 | 利用 | りよう | use | 04 |
+| 12 | 毎朝 | まいあさ | (has 毎 = every) | 02 |
+| 13 | 変更 | へんこう | change | 03 |
+| 14 | 初めて | はじめて | for the first time | 04 |
+| 15 | 住む | すむ | live | 06 |
+| 16 | 調べる | しらべる | look up, check | 06 |
+| 17 | 問題 | もんだい | problem | 05 |
+| 18 | 病気 | びょうき | illness | 05 |
+| 19 | 売り場 | うりば | sales counter | 06 |
+| 20 | 貸す | かす | lend | 06 |
 
 </details>
 
