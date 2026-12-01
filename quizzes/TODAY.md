@@ -1,59 +1,59 @@
-# Daily kanji quiz - 2026-11-30
+# Daily kanji quiz - 2026-12-01
 
-**6 days to JLPT N3 (2026-12-06).**
+**5 days to JLPT N3 (2026-12-06).**
 
 Pool: 244 words from 6 batches. Say each answer **aloud** before opening the answers.
 
 ## A. Read it (write the hiragana)
 
-1. 東
-2. 半分
-3. 高い
-4. 予定
-5. 動く
-6. 名前
-7. 出る
-8. 別
-9. 有名
-10. 届く
-11. 利用
-12. 毎朝
+1. 寝る
+2. お客さん
+3. 病院
+4. 安心
+5. 元気
+6. お父さん
+7. 朝ご飯
+8. 便利
+9. 病気
+10. 今
+11. 返事
+12. 決まる
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. change - へんこう
-14. for the first time - はじめて
-15. live - すむ
-16. look up, check - しらべる
-17. problem - もんだい
-18. illness - びょうき
-19. sales counter - うりば
-20. lend - かす
+13. question - しつもん
+14. sell - うる
+15. lend - かす
+16. wash - あらう
+17. plan - よてい
+18. use - りよう
+19. work, job - しごと
+20. practice - れんしゅう
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 東 | ひがし | (has 東 = east) | 02 |
-| 2 | 半分 | はんぶん | (has 半 = half) | 02 |
-| 3 | 高い | たかい | (has 高 = high, expensive) | 04 |
-| 4 | 予定 | よてい | plan | 03 |
-| 5 | 動く | うごく | move | 06 |
-| 6 | 名前 | なまえ | (has 前 = before, front) | 02 |
-| 7 | 出る | でる | (has 出 = exit, go out) | 01 |
-| 8 | 別 | べつ | another | 04 |
-| 9 | 有名 | ゆうめい | famous | 02 |
-| 10 | 届く | とどく | arrive | 03 |
-| 11 | 利用 | りよう | use | 04 |
-| 12 | 毎朝 | まいあさ | (has 毎 = every) | 02 |
-| 13 | 変更 | へんこう | change | 03 |
-| 14 | 初めて | はじめて | for the first time | 04 |
-| 15 | 住む | すむ | live | 06 |
-| 16 | 調べる | しらべる | look up, check | 06 |
-| 17 | 問題 | もんだい | problem | 05 |
-| 18 | 病気 | びょうき | illness | 05 |
-| 19 | 売り場 | うりば | sales counter | 06 |
-| 20 | 貸す | かす | lend | 06 |
+| 1 | 寝る | ねる | sleep | 06 |
+| 2 | お客さん | おきゃくさん | customer | 05 |
+| 3 | 病院 | びょういん | hospital | 05 |
+| 4 | 安心 | あんしん | relief | 04 |
+| 5 | 元気 | げんき | healthy | 01 |
+| 6 | お父さん | おとうさん | (has 父 = father) | 05 |
+| 7 | 朝ご飯 | あさごはん | (has 朝 = morning) | 02 |
+| 8 | 便利 | べんり | convenient | 04 |
+| 9 | 病気 | びょうき | illness | 05 |
+| 10 | 今 | いま | (has 今 = now) | 02 |
+| 11 | 返事 | へんじ | reply | 06 |
+| 12 | 決まる | きまる | be decided | 06 |
+| 13 | 質問 | しつもん | question | 05 |
+| 14 | 売る | うる | sell | 06 |
+| 15 | 貸す | かす | lend | 06 |
+| 16 | 洗う | あらう | wash | 06 |
+| 17 | 予定 | よてい | plan | 03 |
+| 18 | 利用 | りよう | use | 04 |
+| 19 | 仕事 | しごと | work, job | 01 |
+| 20 | 練習 | れんしゅう | practice | 05 |
 
 </details>
 
