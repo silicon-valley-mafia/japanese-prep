@@ -1,59 +1,59 @@
-# Daily kanji quiz - 2026-12-06
+# Daily kanji quiz - 2026-12-07
 
-**Exam day. Check-in 12:05-12:30. Breathe; never leave a blank.**
+N3 is done - this quiz keeps the kanji alive for N2.
 
 Pool: 244 words from 6 batches. Say each answer **aloud** before opening the answers.
 
 ## A. Read it (write the hiragana)
 
-1. 寝坊
-2. 外国
-3. 安心
-4. 変更
-5. 始まる
-6. 電車
-7. 早い
-8. 行く
-9. 集合
-10. 話す
-11. 車
-12. 駅
+1. 休む
+2. 作文
+3. 売り場
+4. 始まる
+5. 遠い
+6. 毎月
+7. 乗り物
+8. 人
+9. 答え
+10. 必ず
+11. 社長
+12. 決まる
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. especially - とくに
-14. essay - さくぶん
-15. reply - へんじ
-16. hospital - びょういん
-17. teacher - せんせい
-18. laundry - せんたく
-19. lend - かす
-20. walk - あるく
+13. sell - うる
+14. Japan - にほん
+15. a.m. - ごぜん
+16. especially - とくに
+17. contact - れんらく
+18. customer - おきゃくさん
+19. homework - しゅくだい
+20. taste - あじ
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 寝坊 | ねぼう | oversleep | 06 |
-| 2 | 外国 | がいこく | (has 外 = outside) | 02 |
-| 3 | 安心 | あんしん | relief | 04 |
-| 4 | 変更 | へんこう | change | 03 |
-| 5 | 始まる | はじまる | (has 始 = begin) | 03 |
-| 6 | 電車 | でんしゃ | train | 01 |
-| 7 | 早い | はやい | (has 早 = early) | 04 |
-| 8 | 行く | いく | (has 行 = go) | 01 |
-| 9 | 集合 | しゅうごう | meeting up | 06 |
-| 10 | 話す | はなす | to speak | 01 |
-| 11 | 車 | くるま | car | 01 |
-| 12 | 駅 | えき | (has 駅 = station) | 02 |
-| 13 | 特に | とくに | especially | 04 |
-| 14 | 作文 | さくぶん | essay | 05 |
-| 15 | 返事 | へんじ | reply | 06 |
-| 16 | 病院 | びょういん | hospital | 05 |
-| 17 | 先生 | せんせい | teacher | 01 |
-| 18 | 洗濯 | せんたく | laundry | 06 |
-| 19 | 貸す | かす | lend | 06 |
-| 20 | 歩く | あるく | walk | 06 |
+| 1 | 休む | やすむ | (has 休 = rest) | 02 |
+| 2 | 作文 | さくぶん | essay | 05 |
+| 3 | 売り場 | うりば | sales counter | 06 |
+| 4 | 始まる | はじまる | (has 始 = begin) | 03 |
+| 5 | 遠い | とおい | (has 遠 = far) | 04 |
+| 6 | 毎月 | まいつき | (has 月 = moon, month) | 02 |
+| 7 | 乗り物 | のりもの | vehicle | 06 |
+| 8 | 人 | ひと | (has 人 = person) | 01 |
+| 9 | 答え | こたえ | (has 答 = answer) | 05 |
+| 10 | 必ず | かならず | without fail | 03 |
+| 11 | 社長 | しゃちょう | company president | 04 |
+| 12 | 決まる | きまる | be decided | 06 |
+| 13 | 売る | うる | sell | 06 |
+| 14 | 日本 | にほん | Japan | 01 |
+| 15 | 午前 | ごぜん | a.m. | 02 |
+| 16 | 特に | とくに | especially | 04 |
+| 17 | 連絡 | れんらく | contact | 03 |
+| 18 | お客さん | おきゃくさん | customer | 05 |
+| 19 | 宿題 | しゅくだい | homework | 05 |
+| 20 | 味 | あじ | taste | 01 |
 
 </details>
 
