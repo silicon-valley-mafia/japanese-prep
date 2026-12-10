@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-09
+# Daily kanji quiz - 2026-12-10
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 大きい
-2. 毎朝
-3. 東京
-4. 正しい
-5. 止まる
-6. 教室
-7. 歩く
-8. 上
-9. 思う
-10. 行く
-11. 買い物
-12. 運ぶ
+1. 分かる
+2. 続く
+3. 外
+4. 送る
+5. お母さん
+6. 食べる
+7. 会社員
+8. 明日
+9. 朝ご飯
+10. 出る
+11. 午後
+12. 外国
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. university - だいがく
-14. apply - もうしこむ
-15. exercise - うんどう
-16. practice - れんしゅう
-17. departure - しゅっぱつ
-18. keep doing - つづける
-19. bring - もってくる
-20. address - じゅうしょ
+13. driving - うんてん
+14. subway - ちかてつ
+15. athlete - せんしゅ
+16. company - かいしゃ
+17. book - ほん
+18. return to one's country - きこく
+19. condition - ちょうし
+20. thing left behind - わすれもの
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 大きい | おおきい | (has 大 = big) | 01 |
-| 2 | 毎朝 | まいあさ | (has 毎 = every) | 02 |
-| 3 | 東京 | とうきょう | (has 東 = east) | 02 |
-| 4 | 正しい | ただしい | (has 正 = correct) | 04 |
-| 5 | 止まる | とまる | stop | 06 |
-| 6 | 教室 | きょうしつ | classroom | 05 |
-| 7 | 歩く | あるく | walk | 06 |
-| 8 | 上 | うえ | (has 上 = up) | 02 |
-| 9 | 思う | おもう | (has 思 = think) | 01 |
-| 10 | 行く | いく | (has 行 = go) | 01 |
-| 11 | 買い物 | かいもの | shopping | 06 |
-| 12 | 運ぶ | はこぶ | carry | 06 |
-| 13 | 大学 | だいがく | university | 01 |
-| 14 | 申し込む | もうしこむ | apply | 03 |
-| 15 | 運動 | うんどう | exercise | 06 |
-| 16 | 練習 | れんしゅう | practice | 05 |
-| 17 | 出発 | しゅっぱつ | departure | 01 |
-| 18 | 続ける | つづける | keep doing | 06 |
-| 19 | 持って来る | もってくる | bring | 03 |
-| 20 | 住所 | じゅうしょ | address | 06 |
+| 1 | 分かる | わかる | (has 分 = part, minute, understand) | 01 |
+| 2 | 続く | つづく | continue | 06 |
+| 3 | 外 | そと | (has 外 = outside) | 02 |
+| 4 | 送る | おくる | (has 送 = send) | 03 |
+| 5 | お母さん | おかあさん | (has 母 = mother) | 05 |
+| 6 | 食べる | たべる | (has 食 = eat) | 01 |
+| 7 | 会社員 | かいしゃいん | office worker | 05 |
+| 8 | 明日 | あした | (has 明 = bright) | 04 |
+| 9 | 朝ご飯 | あさごはん | (has 朝 = morning) | 02 |
+| 10 | 出る | でる | (has 出 = exit, go out) | 01 |
+| 11 | 午後 | ごご | p.m. | 02 |
+| 12 | 外国 | がいこく | (has 外 = outside) | 02 |
+| 13 | 運転 | うんてん | driving | 06 |
+| 14 | 地下鉄 | ちかてつ | subway | 02 |
+| 15 | 選手 | せんしゅ | athlete | 06 |
+| 16 | 会社 | かいしゃ | company | 01 |
+| 17 | 本 | ほん | book | 01 |
+| 18 | 帰国 | きこく | return to one's country | 06 |
+| 19 | 調子 | ちょうし | condition | 06 |
+| 20 | 忘れ物 | わすれもの | thing left behind | 06 |
 
 </details>
 
