@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-10
+# Daily kanji quiz - 2026-12-11
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 分かる
-2. 続く
-3. 外
-4. 送る
-5. お母さん
-6. 食べる
-7. 会社員
-8. 明日
-9. 朝ご飯
-10. 出る
-11. 午後
-12. 外国
+1. 調子
+2. 止まる
+3. 心
+4. 医者
+5. 休み
+6. 母
+7. 大きい
+8. 必ず
+9. 返事
+10. 弱い
+11. 住所
+12. 子供
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. driving - うんてん
-14. subway - ちかてつ
-15. athlete - せんしゅ
-16. company - かいしゃ
-17. book - ほん
+13. walk - あるく
+14. next week - らいしゅう
+15. especially - とくに
+16. sleep - ねる
+17. shop clerk - てんいん
 18. return to one's country - きこく
-19. condition - ちょうし
-20. thing left behind - わすれもの
+19. relief - あんしん
+20. change - へんこう
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 分かる | わかる | (has 分 = part, minute, understand) | 01 |
-| 2 | 続く | つづく | continue | 06 |
-| 3 | 外 | そと | (has 外 = outside) | 02 |
-| 4 | 送る | おくる | (has 送 = send) | 03 |
-| 5 | お母さん | おかあさん | (has 母 = mother) | 05 |
-| 6 | 食べる | たべる | (has 食 = eat) | 01 |
-| 7 | 会社員 | かいしゃいん | office worker | 05 |
-| 8 | 明日 | あした | (has 明 = bright) | 04 |
-| 9 | 朝ご飯 | あさごはん | (has 朝 = morning) | 02 |
-| 10 | 出る | でる | (has 出 = exit, go out) | 01 |
-| 11 | 午後 | ごご | p.m. | 02 |
-| 12 | 外国 | がいこく | (has 外 = outside) | 02 |
-| 13 | 運転 | うんてん | driving | 06 |
-| 14 | 地下鉄 | ちかてつ | subway | 02 |
-| 15 | 選手 | せんしゅ | athlete | 06 |
-| 16 | 会社 | かいしゃ | company | 01 |
-| 17 | 本 | ほん | book | 01 |
+| 1 | 調子 | ちょうし | condition | 06 |
+| 2 | 止まる | とまる | stop | 06 |
+| 3 | 心 | こころ | (has 心 = heart) | 05 |
+| 4 | 医者 | いしゃ | doctor | 05 |
+| 5 | 休み | やすみ | (has 休 = rest) | 02 |
+| 6 | 母 | はは | (has 母 = mother) | 05 |
+| 7 | 大きい | おおきい | (has 大 = big) | 01 |
+| 8 | 必ず | かならず | without fail | 03 |
+| 9 | 返事 | へんじ | reply | 06 |
+| 10 | 弱い | よわい | (has 弱 = weak) | 04 |
+| 11 | 住所 | じゅうしょ | address | 06 |
+| 12 | 子供 | こども | (has 子 = child) | 05 |
+| 13 | 歩く | あるく | walk | 06 |
+| 14 | 来週 | らいしゅう | next week | 01 |
+| 15 | 特に | とくに | especially | 04 |
+| 16 | 寝る | ねる | sleep | 06 |
+| 17 | 店員 | てんいん | shop clerk | 02 |
 | 18 | 帰国 | きこく | return to one's country | 06 |
-| 19 | 調子 | ちょうし | condition | 06 |
-| 20 | 忘れ物 | わすれもの | thing left behind | 06 |
+| 19 | 安心 | あんしん | relief | 04 |
+| 20 | 変更 | へんこう | change | 03 |
 
 </details>
 
