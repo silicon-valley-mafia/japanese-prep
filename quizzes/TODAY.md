@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-13
+# Daily kanji quiz - 2026-12-14
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 半分
-2. 持つ
-3. 押す
-4. 起きる
-5. 名前
-6. 決める
-7. 帰る
-8. 決まる
-9. 別
-10. 申し込む
-11. 見る
-12. 開く
+1. 日本人
+2. 国
+3. 文化
+4. 選ぶ
+5. 見る
+6. 急に
+7. 高い
+8. 降りる
+9. 売る
+10. 今年
+11. 取る
+12. 道
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. use - りよう
-14. bring - もってくる
-15. important - じゅうよう
-16. hospitalised - にゅういん
-17. illness - びょうき
-18. laundry - せんたく
-19. book - ほん
-20. easy - かんたん
+13. doctor - いしゃ
+14. relief - あんしん
+15. thing left behind - わすれもの
+16. hospital - びょういん
+17. company - かいしゃ
+18. wake someone - おこす
+19. reservation - よやく
+20. laundry - せんたく
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 半分 | はんぶん | (has 半 = half) | 02 |
-| 2 | 持つ | もつ | (has 持 = hold) | 03 |
-| 3 | 押す | おす | push, press a button | 06 |
-| 4 | 起きる | おきる | get up | 06 |
-| 5 | 名前 | なまえ | (has 前 = before, front) | 02 |
-| 6 | 決める | きめる | decide | 06 |
-| 7 | 帰る | かえる | go home | 06 |
-| 8 | 決まる | きまる | be decided | 06 |
-| 9 | 別 | べつ | another | 04 |
-| 10 | 申し込む | もうしこむ | apply | 03 |
-| 11 | 見る | みる | (has 見 = see) | 01 |
-| 12 | 開く | あく | (has 開 = open) | 03 |
-| 13 | 利用 | りよう | use | 04 |
-| 14 | 持って来る | もってくる | bring | 03 |
-| 15 | 重要 | じゅうよう | important | 04 |
-| 16 | 入院 | にゅういん | hospitalised | 05 |
-| 17 | 病気 | びょうき | illness | 05 |
-| 18 | 洗濯 | せんたく | laundry | 06 |
-| 19 | 本 | ほん | book | 01 |
-| 20 | 簡単 | かんたん | easy | 04 |
+| 1 | 日本人 | にほんじん | (has 人 = person) | 01 |
+| 2 | 国 | くに | (has 国 = country) | 02 |
+| 3 | 文化 | ぶんか | culture | 05 |
+| 4 | 選ぶ | えらぶ | choose | 06 |
+| 5 | 見る | みる | (has 見 = see) | 01 |
+| 6 | 急に | きゅうに | suddenly | 06 |
+| 7 | 高い | たかい | (has 高 = high, expensive) | 04 |
+| 8 | 降りる | おりる | get off | 06 |
+| 9 | 売る | うる | sell | 06 |
+| 10 | 今年 | ことし | (has 今 = now) | 02 |
+| 11 | 取る | とる | take | 06 |
+| 12 | 道 | みち | (has 道 = road) | 02 |
+| 13 | 医者 | いしゃ | doctor | 05 |
+| 14 | 安心 | あんしん | relief | 04 |
+| 15 | 忘れ物 | わすれもの | thing left behind | 06 |
+| 16 | 病院 | びょういん | hospital | 05 |
+| 17 | 会社 | かいしゃ | company | 01 |
+| 18 | 起こす | おこす | wake someone | 06 |
+| 19 | 予約 | よやく | reservation | 03 |
+| 20 | 洗濯 | せんたく | laundry | 06 |
 
 </details>
 
