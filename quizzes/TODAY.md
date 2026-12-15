@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-14
+# Daily kanji quiz - 2026-12-16
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 日本人
-2. 国
-3. 文化
-4. 選ぶ
-5. 見る
-6. 急に
-7. 高い
-8. 降りる
-9. 売る
-10. 今年
-11. 取る
-12. 道
+1. 返す
+2. 閉める
+3. 走る
+4. 言う
+5. 集める
+6. 新しい
+7. 電話
+8. 地下鉄
+9. お父さん
+10. 教室
+11. 電車
+12. 調べる
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. doctor - いしゃ
-14. relief - あんしん
-15. thing left behind - わすれもの
-16. hospital - びょういん
-17. company - かいしゃ
-18. wake someone - おこす
-19. reservation - よやく
-20. laundry - せんたく
+13. last - さいご
+14. suddenly - きゅうに
+15. illness - びょうき
+16. relief - あんしん
+17. oversleep - ねぼう
+18. application - もうしこみ
+19. arrive - とどく
+20. doctor - いしゃ
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 日本人 | にほんじん | (has 人 = person) | 01 |
-| 2 | 国 | くに | (has 国 = country) | 02 |
-| 3 | 文化 | ぶんか | culture | 05 |
-| 4 | 選ぶ | えらぶ | choose | 06 |
-| 5 | 見る | みる | (has 見 = see) | 01 |
-| 6 | 急に | きゅうに | suddenly | 06 |
-| 7 | 高い | たかい | (has 高 = high, expensive) | 04 |
-| 8 | 降りる | おりる | get off | 06 |
-| 9 | 売る | うる | sell | 06 |
-| 10 | 今年 | ことし | (has 今 = now) | 02 |
-| 11 | 取る | とる | take | 06 |
-| 12 | 道 | みち | (has 道 = road) | 02 |
-| 13 | 医者 | いしゃ | doctor | 05 |
-| 14 | 安心 | あんしん | relief | 04 |
-| 15 | 忘れ物 | わすれもの | thing left behind | 06 |
-| 16 | 病院 | びょういん | hospital | 05 |
-| 17 | 会社 | かいしゃ | company | 01 |
-| 18 | 起こす | おこす | wake someone | 06 |
-| 19 | 予約 | よやく | reservation | 03 |
-| 20 | 洗濯 | せんたく | laundry | 06 |
+| 1 | 返す | かえす | return an item | 06 |
+| 2 | 閉める | しめる | (has 閉 = close) | 03 |
+| 3 | 走る | はしる | run | 06 |
+| 4 | 言う | いう | (has 言 = say) | 01 |
+| 5 | 集める | あつめる | collect | 06 |
+| 6 | 新しい | あたらしい | (has 新 = new) | 04 |
+| 7 | 電話 | でんわ | phone | 01 |
+| 8 | 地下鉄 | ちかてつ | subway | 02 |
+| 9 | お父さん | おとうさん | (has 父 = father) | 05 |
+| 10 | 教室 | きょうしつ | classroom | 05 |
+| 11 | 電車 | でんしゃ | train | 01 |
+| 12 | 調べる | しらべる | look up, check | 06 |
+| 13 | 最後 | さいご | last | 02 |
+| 14 | 急に | きゅうに | suddenly | 06 |
+| 15 | 病気 | びょうき | illness | 05 |
+| 16 | 安心 | あんしん | relief | 04 |
+| 17 | 寝坊 | ねぼう | oversleep | 06 |
+| 18 | 申し込み | もうしこみ | application | 03 |
+| 19 | 届く | とどく | arrive | 03 |
+| 20 | 医者 | いしゃ | doctor | 05 |
 
 </details>
 
