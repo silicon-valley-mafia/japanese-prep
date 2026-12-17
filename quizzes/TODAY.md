@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-16
+# Daily kanji quiz - 2026-12-17
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 返す
-2. 閉める
-3. 走る
-4. 言う
-5. 集める
-6. 新しい
-7. 電話
-8. 地下鉄
-9. お父さん
-10. 教室
-11. 電車
-12. 調べる
+1. 近い
+2. 大きい
+3. 先生
+4. 大変
+5. 人
+6. 暗い
+7. 終わる
+8. 知る
+9. 西
+10. 最初
+11. 午後
+12. 質問
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. last - さいご
-14. suddenly - きゅうに
-15. illness - びょうき
-16. relief - あんしん
-17. oversleep - ねぼう
-18. application - もうしこみ
-19. arrive - とどく
-20. doctor - いしゃ
+13. study - べんきょう
+14. memorise - おぼえる
+15. Japan - にほん
+16. go home - かえる
+17. sleep - ねる
+18. caution - ちゅうい
+19. forget - わすれる
+20. anxiety - ふあん
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 返す | かえす | return an item | 06 |
-| 2 | 閉める | しめる | (has 閉 = close) | 03 |
-| 3 | 走る | はしる | run | 06 |
-| 4 | 言う | いう | (has 言 = say) | 01 |
-| 5 | 集める | あつめる | collect | 06 |
-| 6 | 新しい | あたらしい | (has 新 = new) | 04 |
-| 7 | 電話 | でんわ | phone | 01 |
-| 8 | 地下鉄 | ちかてつ | subway | 02 |
-| 9 | お父さん | おとうさん | (has 父 = father) | 05 |
-| 10 | 教室 | きょうしつ | classroom | 05 |
-| 11 | 電車 | でんしゃ | train | 01 |
-| 12 | 調べる | しらべる | look up, check | 06 |
-| 13 | 最後 | さいご | last | 02 |
-| 14 | 急に | きゅうに | suddenly | 06 |
-| 15 | 病気 | びょうき | illness | 05 |
-| 16 | 安心 | あんしん | relief | 04 |
-| 17 | 寝坊 | ねぼう | oversleep | 06 |
-| 18 | 申し込み | もうしこみ | application | 03 |
-| 19 | 届く | とどく | arrive | 03 |
-| 20 | 医者 | いしゃ | doctor | 05 |
+| 1 | 近い | ちかい | (has 近 = near) | 04 |
+| 2 | 大きい | おおきい | (has 大 = big) | 01 |
+| 3 | 先生 | せんせい | teacher | 01 |
+| 4 | 大変 | たいへん | (has 変 = change, strange) | 03 |
+| 5 | 人 | ひと | (has 人 = person) | 01 |
+| 6 | 暗い | くらい | (has 暗 = dark) | 04 |
+| 7 | 終わる | おわる | (has 終 = end) | 03 |
+| 8 | 知る | しる | (has 知 = know) | 03 |
+| 9 | 西 | にし | (has 西 = west) | 02 |
+| 10 | 最初 | さいしょ | first | 04 |
+| 11 | 午後 | ごご | p.m. | 02 |
+| 12 | 質問 | しつもん | question | 05 |
+| 13 | 勉強 | べんきょう | study | 04 |
+| 14 | 覚える | おぼえる | memorise | 06 |
+| 15 | 日本 | にほん | Japan | 01 |
+| 16 | 帰る | かえる | go home | 06 |
+| 17 | 寝る | ねる | sleep | 06 |
+| 18 | 注意 | ちゅうい | caution | 03 |
+| 19 | 忘れる | わすれる | forget | 06 |
+| 20 | 不安 | ふあん | anxiety | 04 |
 
 </details>
 
