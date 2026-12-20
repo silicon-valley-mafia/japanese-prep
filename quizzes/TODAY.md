@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-19
+# Daily kanji quiz - 2026-12-20
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 起こす
-2. 母
-3. 便利
-4. 下
-5. 習う
-6. 試験
-7. 先週
-8. 強い
-9. 決まる
-10. 売る
-11. 友達
-12. 終わる
+1. 動く
+2. 降る
+3. 答える
+4. 入口
+5. お母さん
+6. 近い
+7. 三人
+8. 寝坊
+9. 受け取る
+10. 重要
+11. 起こす
+12. 返す
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. time, hours - じかん
-14. hurry - いそぐ
-15. arrive - つく
-16. being late - ちこく
-17. experience - けいけん
-18. mood - きぶん
-19. without fail - かならず
-20. every day - まいにち
+13. stop - とまる
+14. opinion - いけん
+15. departure - しゅっぱつ
+16. return to one's country - きこく
+17. sometimes - ときどき
+18. reply - へんじ
+19. work - はたらく
+20. worry - しんぱい
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 起こす | おこす | wake someone | 06 |
-| 2 | 母 | はは | (has 母 = mother) | 05 |
-| 3 | 便利 | べんり | convenient | 04 |
-| 4 | 下 | した | (has 下 = down) | 02 |
-| 5 | 習う | ならう | (has 習 = learn) | 05 |
-| 6 | 試験 | しけん | exam | 05 |
-| 7 | 先週 | せんしゅう | last week | 01 |
-| 8 | 強い | つよい | (has 強 = strong) | 04 |
-| 9 | 決まる | きまる | be decided | 06 |
-| 10 | 売る | うる | sell | 06 |
-| 11 | 友達 | ともだち | (has 友 = friend) | 05 |
-| 12 | 終わる | おわる | (has 終 = end) | 03 |
-| 13 | 時間 | じかん | time, hours | 01 |
-| 14 | 急ぐ | いそぐ | hurry | 06 |
-| 15 | 着く | つく | arrive | 06 |
-| 16 | 遅刻 | ちこく | being late | 04 |
-| 17 | 経験 | けいけん | experience | 05 |
-| 18 | 気分 | きぶん | mood | 01 |
-| 19 | 必ず | かならず | without fail | 03 |
-| 20 | 毎日 | まいにち | every day | 01 |
+| 1 | 動く | うごく | move | 06 |
+| 2 | 降る | ふる | rain/snow falls | 06 |
+| 3 | 答える | こたえる | (has 答 = answer) | 05 |
+| 4 | 入口 | いりぐち | entrance | 01 |
+| 5 | お母さん | おかあさん | (has 母 = mother) | 05 |
+| 6 | 近い | ちかい | (has 近 = near) | 04 |
+| 7 | 三人 | さんにん | (has 人 = person) | 01 |
+| 8 | 寝坊 | ねぼう | oversleep | 06 |
+| 9 | 受け取る | うけとる | receive | 06 |
+| 10 | 重要 | じゅうよう | important | 04 |
+| 11 | 起こす | おこす | wake someone | 06 |
+| 12 | 返す | かえす | return an item | 06 |
+| 13 | 止まる | とまる | stop | 06 |
+| 14 | 意見 | いけん | opinion | 01 |
+| 15 | 出発 | しゅっぱつ | departure | 01 |
+| 16 | 帰国 | きこく | return to one's country | 06 |
+| 17 | 時々 | ときどき | sometimes | 01 |
+| 18 | 返事 | へんじ | reply | 06 |
+| 19 | 働く | はたらく | work | 06 |
+| 20 | 心配 | しんぱい | worry | 05 |
 
 </details>
 
