@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-24
+# Daily kanji quiz - 2026-12-25
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 病院
-2. 押す
-3. 天気
-4. 簡単
-5. 西
-6. 新聞
-7. 重要
-8. 安い
-9. 日曜日
-10. 売り場
-11. 弱い
-12. 行く
+1. 別
+2. 入院
+3. 忘れる
+4. 買い物
+5. 今日
+6. 先月
+7. 必要
+8. 病気
+9. 忘れ物
+10. 先生
+11. 最後
+12. 歩く
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. get off - おりる
-14. application - もうしこみ
-15. stop - とまる
-16. trip - りょこう
-17. caution - ちゅうい
-18. without fail - かならず
-19. study - べんきょう
-20. practice - れんしゅう
+13. receive - うけとる
+14. return an item - かえす
+15. take - とる
+16. apply - もうしこむ
+17. sales counter - うりば
+18. memorise - おぼえる
+19. especially - とくに
+20. return to one's country - きこく
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 病院 | びょういん | hospital | 05 |
-| 2 | 押す | おす | push, press a button | 06 |
-| 3 | 天気 | てんき | weather | 01 |
-| 4 | 簡単 | かんたん | easy | 04 |
-| 5 | 西 | にし | (has 西 = west) | 02 |
-| 6 | 新聞 | しんぶん | newspaper | 04 |
-| 7 | 重要 | じゅうよう | important | 04 |
-| 8 | 安い | やすい | (has 安 = cheap, calm) | 04 |
-| 9 | 日曜日 | にちようび | (has 曜 = weekday) | 02 |
-| 10 | 売り場 | うりば | sales counter | 06 |
-| 11 | 弱い | よわい | (has 弱 = weak) | 04 |
-| 12 | 行く | いく | (has 行 = go) | 01 |
-| 13 | 降りる | おりる | get off | 06 |
-| 14 | 申し込み | もうしこみ | application | 03 |
-| 15 | 止まる | とまる | stop | 06 |
-| 16 | 旅行 | りょこう | trip | 01 |
-| 17 | 注意 | ちゅうい | caution | 03 |
-| 18 | 必ず | かならず | without fail | 03 |
-| 19 | 勉強 | べんきょう | study | 04 |
-| 20 | 練習 | れんしゅう | practice | 05 |
+| 1 | 別 | べつ | another | 04 |
+| 2 | 入院 | にゅういん | hospitalised | 05 |
+| 3 | 忘れる | わすれる | forget | 06 |
+| 4 | 買い物 | かいもの | shopping | 06 |
+| 5 | 今日 | きょう | (has 今 = now) | 02 |
+| 6 | 先月 | せんげつ | (has 月 = moon, month) | 02 |
+| 7 | 必要 | ひつよう | necessary | 03 |
+| 8 | 病気 | びょうき | illness | 05 |
+| 9 | 忘れ物 | わすれもの | thing left behind | 06 |
+| 10 | 先生 | せんせい | teacher | 01 |
+| 11 | 最後 | さいご | last | 02 |
+| 12 | 歩く | あるく | walk | 06 |
+| 13 | 受け取る | うけとる | receive | 06 |
+| 14 | 返す | かえす | return an item | 06 |
+| 15 | 取る | とる | take | 06 |
+| 16 | 申し込む | もうしこむ | apply | 03 |
+| 17 | 売り場 | うりば | sales counter | 06 |
+| 18 | 覚える | おぼえる | memorise | 06 |
+| 19 | 特に | とくに | especially | 04 |
+| 20 | 帰国 | きこく | return to one's country | 06 |
 
 </details>
 
