@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-25
+# Daily kanji quiz - 2026-12-26
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 別
-2. 入院
-3. 忘れる
-4. 買い物
-5. 今日
-6. 先月
-7. 必要
-8. 病気
-9. 忘れ物
-10. 先生
-11. 最後
-12. 歩く
+1. 早い
+2. 説明
+3. 道
+4. 貸す
+5. 必要
+6. 意見
+7. 重い
+8. 届く
+9. 知る
+10. 女の人
+11. 会う
+12. 下
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. receive - うけとる
-14. return an item - かえす
-15. take - とる
-16. apply - もうしこむ
-17. sales counter - うりば
-18. memorise - おぼえる
-19. especially - とくに
-20. return to one's country - きこく
+13. carry - はこぶ
+14. last - さいご
+15. trip - りょこう
+16. work, job - しごと
+17. athlete - せんしゅ
+18. a.m. - ごぜん
+19. sell - うる
+20. homework - しゅくだい
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 別 | べつ | another | 04 |
-| 2 | 入院 | にゅういん | hospitalised | 05 |
-| 3 | 忘れる | わすれる | forget | 06 |
-| 4 | 買い物 | かいもの | shopping | 06 |
-| 5 | 今日 | きょう | (has 今 = now) | 02 |
-| 6 | 先月 | せんげつ | (has 月 = moon, month) | 02 |
-| 7 | 必要 | ひつよう | necessary | 03 |
-| 8 | 病気 | びょうき | illness | 05 |
-| 9 | 忘れ物 | わすれもの | thing left behind | 06 |
-| 10 | 先生 | せんせい | teacher | 01 |
-| 11 | 最後 | さいご | last | 02 |
-| 12 | 歩く | あるく | walk | 06 |
-| 13 | 受け取る | うけとる | receive | 06 |
-| 14 | 返す | かえす | return an item | 06 |
-| 15 | 取る | とる | take | 06 |
-| 16 | 申し込む | もうしこむ | apply | 03 |
-| 17 | 売り場 | うりば | sales counter | 06 |
-| 18 | 覚える | おぼえる | memorise | 06 |
-| 19 | 特に | とくに | especially | 04 |
-| 20 | 帰国 | きこく | return to one's country | 06 |
+| 1 | 早い | はやい | (has 早 = early) | 04 |
+| 2 | 説明 | せつめい | explanation | 04 |
+| 3 | 道 | みち | (has 道 = road) | 02 |
+| 4 | 貸す | かす | lend | 06 |
+| 5 | 必要 | ひつよう | necessary | 03 |
+| 6 | 意見 | いけん | opinion | 01 |
+| 7 | 重い | おもい | (has 重 = heavy) | 04 |
+| 8 | 届く | とどく | arrive | 03 |
+| 9 | 知る | しる | (has 知 = know) | 03 |
+| 10 | 女の人 | おんなのひと | (has 女 = woman) | 05 |
+| 11 | 会う | あう | to meet | 01 |
+| 12 | 下 | した | (has 下 = down) | 02 |
+| 13 | 運ぶ | はこぶ | carry | 06 |
+| 14 | 最後 | さいご | last | 02 |
+| 15 | 旅行 | りょこう | trip | 01 |
+| 16 | 仕事 | しごと | work, job | 01 |
+| 17 | 選手 | せんしゅ | athlete | 06 |
+| 18 | 午前 | ごぜん | a.m. | 02 |
+| 19 | 売る | うる | sell | 06 |
+| 20 | 宿題 | しゅくだい | homework | 05 |
 
 </details>
 
