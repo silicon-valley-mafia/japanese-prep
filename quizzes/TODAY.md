@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-26
+# Daily kanji quiz - 2026-12-27
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 早い
-2. 説明
-3. 道
-4. 貸す
-5. 必要
-6. 意見
-7. 重い
-8. 届く
-9. 知る
-10. 女の人
-11. 会う
-12. 下
+1. 新聞
+2. 閉める
+3. 勉強
+4. 子供
+5. 注意
+6. 社長
+7. 遠い
+8. 簡単
+9. 降る
+10. 集合
+11. 早い
+12. 特に
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. carry - はこぶ
-14. last - さいご
-15. trip - りょこう
-16. work, job - しごと
-17. athlete - せんしゅ
-18. a.m. - ごぜん
-19. sell - うる
-20. homework - しゅくだい
+13. plan - よてい
+14. sales counter - うりば
+15. return to one's country - きこく
+16. to speak - はなす
+17. notice - おしらせ
+18. use - りよう
+19. next week - らいしゅう
+20. meaning - いみ
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 早い | はやい | (has 早 = early) | 04 |
-| 2 | 説明 | せつめい | explanation | 04 |
-| 3 | 道 | みち | (has 道 = road) | 02 |
-| 4 | 貸す | かす | lend | 06 |
-| 5 | 必要 | ひつよう | necessary | 03 |
-| 6 | 意見 | いけん | opinion | 01 |
-| 7 | 重い | おもい | (has 重 = heavy) | 04 |
-| 8 | 届く | とどく | arrive | 03 |
-| 9 | 知る | しる | (has 知 = know) | 03 |
-| 10 | 女の人 | おんなのひと | (has 女 = woman) | 05 |
-| 11 | 会う | あう | to meet | 01 |
-| 12 | 下 | した | (has 下 = down) | 02 |
-| 13 | 運ぶ | はこぶ | carry | 06 |
-| 14 | 最後 | さいご | last | 02 |
-| 15 | 旅行 | りょこう | trip | 01 |
-| 16 | 仕事 | しごと | work, job | 01 |
-| 17 | 選手 | せんしゅ | athlete | 06 |
-| 18 | 午前 | ごぜん | a.m. | 02 |
-| 19 | 売る | うる | sell | 06 |
-| 20 | 宿題 | しゅくだい | homework | 05 |
+| 1 | 新聞 | しんぶん | newspaper | 04 |
+| 2 | 閉める | しめる | (has 閉 = close) | 03 |
+| 3 | 勉強 | べんきょう | study | 04 |
+| 4 | 子供 | こども | (has 子 = child) | 05 |
+| 5 | 注意 | ちゅうい | caution | 03 |
+| 6 | 社長 | しゃちょう | company president | 04 |
+| 7 | 遠い | とおい | (has 遠 = far) | 04 |
+| 8 | 簡単 | かんたん | easy | 04 |
+| 9 | 降る | ふる | rain/snow falls | 06 |
+| 10 | 集合 | しゅうごう | meeting up | 06 |
+| 11 | 早い | はやい | (has 早 = early) | 04 |
+| 12 | 特に | とくに | especially | 04 |
+| 13 | 予定 | よてい | plan | 03 |
+| 14 | 売り場 | うりば | sales counter | 06 |
+| 15 | 帰国 | きこく | return to one's country | 06 |
+| 16 | 話す | はなす | to speak | 01 |
+| 17 | お知らせ | おしらせ | notice | 03 |
+| 18 | 利用 | りよう | use | 04 |
+| 19 | 来週 | らいしゅう | next week | 01 |
+| 20 | 意味 | いみ | meaning | 01 |
 
 </details>
 
