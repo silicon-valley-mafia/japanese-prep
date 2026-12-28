@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-27
+# Daily kanji quiz - 2026-12-28
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 新聞
-2. 閉める
-3. 勉強
-4. 子供
-5. 注意
-6. 社長
-7. 遠い
-8. 簡単
-9. 降る
-10. 集合
-11. 早い
-12. 特に
+1. 送る
+2. 調子
+3. 休む
+4. 今
+5. 動く
+6. 歩く
+7. 洗濯
+8. 目が覚める
+9. 東
+10. 選手
+11. 来週
+12. 行く
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. plan - よてい
-14. sales counter - うりば
-15. return to one's country - きこく
-16. to speak - はなす
-17. notice - おしらせ
-18. use - りよう
-19. next week - らいしゅう
-20. meaning - いみ
+13. first - さいしょ
+14. push, press a button - おす
+15. famous - ゆうめい
+16. exam - しけん
+17. important - じゅうよう
+18. application - もうしこみ
+19. sales counter - うりば
+20. train - でんしゃ
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 新聞 | しんぶん | newspaper | 04 |
-| 2 | 閉める | しめる | (has 閉 = close) | 03 |
-| 3 | 勉強 | べんきょう | study | 04 |
-| 4 | 子供 | こども | (has 子 = child) | 05 |
-| 5 | 注意 | ちゅうい | caution | 03 |
-| 6 | 社長 | しゃちょう | company president | 04 |
-| 7 | 遠い | とおい | (has 遠 = far) | 04 |
-| 8 | 簡単 | かんたん | easy | 04 |
-| 9 | 降る | ふる | rain/snow falls | 06 |
-| 10 | 集合 | しゅうごう | meeting up | 06 |
-| 11 | 早い | はやい | (has 早 = early) | 04 |
-| 12 | 特に | とくに | especially | 04 |
-| 13 | 予定 | よてい | plan | 03 |
-| 14 | 売り場 | うりば | sales counter | 06 |
-| 15 | 帰国 | きこく | return to one's country | 06 |
-| 16 | 話す | はなす | to speak | 01 |
-| 17 | お知らせ | おしらせ | notice | 03 |
-| 18 | 利用 | りよう | use | 04 |
-| 19 | 来週 | らいしゅう | next week | 01 |
-| 20 | 意味 | いみ | meaning | 01 |
+| 1 | 送る | おくる | (has 送 = send) | 03 |
+| 2 | 調子 | ちょうし | condition | 06 |
+| 3 | 休む | やすむ | (has 休 = rest) | 02 |
+| 4 | 今 | いま | (has 今 = now) | 02 |
+| 5 | 動く | うごく | move | 06 |
+| 6 | 歩く | あるく | walk | 06 |
+| 7 | 洗濯 | せんたく | laundry | 06 |
+| 8 | 目が覚める | めがさめる | wake up | 06 |
+| 9 | 東 | ひがし | (has 東 = east) | 02 |
+| 10 | 選手 | せんしゅ | athlete | 06 |
+| 11 | 来週 | らいしゅう | next week | 01 |
+| 12 | 行く | いく | (has 行 = go) | 01 |
+| 13 | 最初 | さいしょ | first | 04 |
+| 14 | 押す | おす | push, press a button | 06 |
+| 15 | 有名 | ゆうめい | famous | 02 |
+| 16 | 試験 | しけん | exam | 05 |
+| 17 | 重要 | じゅうよう | important | 04 |
+| 18 | 申し込み | もうしこみ | application | 03 |
+| 19 | 売り場 | うりば | sales counter | 06 |
+| 20 | 電車 | でんしゃ | train | 01 |
 
 </details>
 
