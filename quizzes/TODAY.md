@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-29
+# Daily kanji quiz - 2026-12-30
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 遠い
-2. 新聞
-3. 使う
-4. 利用
-5. 調子
-6. 入口
-7. 朝ご飯
-8. 電話
-9. お客さん
-10. 中
-11. 先週
-12. 今週
+1. 散歩
+2. 午後
+3. 説明
+4. 今日
+5. 父
+6. 取る
+7. 暗い
+8. 多い
+9. 押す
+10. 週末
+11. 覚える
+12. 試験
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. exercise - うんどう
-14. last - さいご
-15. make - つくる
-16. reply - へんじ
-17. get on, ride - のる
-18. cancelled - ちゅうし
-19. illness - びょうき
-20. book - ほん
+13. thing left behind - わすれもの
+14. wake someone - おこす
+15. plan - よてい
+16. hospital - びょういん
+17. make - つくる
+18. a.m. - ごぜん
+19. carry - はこぶ
+20. wake up - めがさめる
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 遠い | とおい | (has 遠 = far) | 04 |
-| 2 | 新聞 | しんぶん | newspaper | 04 |
-| 3 | 使う | つかう | (has 使 = use) | 03 |
-| 4 | 利用 | りよう | use | 04 |
-| 5 | 調子 | ちょうし | condition | 06 |
-| 6 | 入口 | いりぐち | entrance | 01 |
-| 7 | 朝ご飯 | あさごはん | (has 朝 = morning) | 02 |
-| 8 | 電話 | でんわ | phone | 01 |
-| 9 | お客さん | おきゃくさん | customer | 05 |
-| 10 | 中 | なか | (has 中 = inside, middle) | 02 |
-| 11 | 先週 | せんしゅう | last week | 01 |
-| 12 | 今週 | こんしゅう | (has 今 = now) | 02 |
-| 13 | 運動 | うんどう | exercise | 06 |
-| 14 | 最後 | さいご | last | 02 |
-| 15 | 作る | つくる | make | 06 |
-| 16 | 返事 | へんじ | reply | 06 |
-| 17 | 乗る | のる | get on, ride | 06 |
-| 18 | 中止 | ちゅうし | cancelled | 02 |
-| 19 | 病気 | びょうき | illness | 05 |
-| 20 | 本 | ほん | book | 01 |
+| 1 | 散歩 | さんぽ | stroll | 06 |
+| 2 | 午後 | ごご | p.m. | 02 |
+| 3 | 説明 | せつめい | explanation | 04 |
+| 4 | 今日 | きょう | (has 今 = now) | 02 |
+| 5 | 父 | ちち | (has 父 = father) | 05 |
+| 6 | 取る | とる | take | 06 |
+| 7 | 暗い | くらい | (has 暗 = dark) | 04 |
+| 8 | 多い | おおい | (has 多 = many) | 04 |
+| 9 | 押す | おす | push, press a button | 06 |
+| 10 | 週末 | しゅうまつ | (has 週 = week) | 02 |
+| 11 | 覚える | おぼえる | memorise | 06 |
+| 12 | 試験 | しけん | exam | 05 |
+| 13 | 忘れ物 | わすれもの | thing left behind | 06 |
+| 14 | 起こす | おこす | wake someone | 06 |
+| 15 | 予定 | よてい | plan | 03 |
+| 16 | 病院 | びょういん | hospital | 05 |
+| 17 | 作る | つくる | make | 06 |
+| 18 | 午前 | ごぜん | a.m. | 02 |
+| 19 | 運ぶ | はこぶ | carry | 06 |
+| 20 | 目が覚める | めがさめる | wake up | 06 |
 
 </details>
 
