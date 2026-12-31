@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2026-12-30
+# Daily kanji quiz - 2026-12-31
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. 散歩
-2. 午後
-3. 説明
-4. 今日
-5. 父
-6. 取る
-7. 暗い
-8. 多い
-9. 押す
-10. 週末
-11. 覚える
-12. 試験
+1. 文化
+2. 後
+3. 乗り物
+4. 選ぶ
+5. 運転
+6. 起きる
+7. 午後
+8. 旅行
+9. 今年
+10. 薬
+11. 確認
+12. 住む
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. thing left behind - わすれもの
-14. wake someone - おこす
-15. plan - よてい
-16. hospital - びょういん
-17. make - つくる
-18. a.m. - ごぜん
-19. carry - はこぶ
-20. wake up - めがさめる
+13. bring - もってくる
+14. get on, ride - のる
+15. meal - しょくじ
+16. work - はたらく
+17. participation - さんか
+18. customer - おきゃくさん
+19. laundry - せんたく
+20. every day - まいにち
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | 散歩 | さんぽ | stroll | 06 |
-| 2 | 午後 | ごご | p.m. | 02 |
-| 3 | 説明 | せつめい | explanation | 04 |
-| 4 | 今日 | きょう | (has 今 = now) | 02 |
-| 5 | 父 | ちち | (has 父 = father) | 05 |
-| 6 | 取る | とる | take | 06 |
-| 7 | 暗い | くらい | (has 暗 = dark) | 04 |
-| 8 | 多い | おおい | (has 多 = many) | 04 |
-| 9 | 押す | おす | push, press a button | 06 |
-| 10 | 週末 | しゅうまつ | (has 週 = week) | 02 |
-| 11 | 覚える | おぼえる | memorise | 06 |
-| 12 | 試験 | しけん | exam | 05 |
-| 13 | 忘れ物 | わすれもの | thing left behind | 06 |
-| 14 | 起こす | おこす | wake someone | 06 |
-| 15 | 予定 | よてい | plan | 03 |
-| 16 | 病院 | びょういん | hospital | 05 |
-| 17 | 作る | つくる | make | 06 |
-| 18 | 午前 | ごぜん | a.m. | 02 |
-| 19 | 運ぶ | はこぶ | carry | 06 |
-| 20 | 目が覚める | めがさめる | wake up | 06 |
+| 1 | 文化 | ぶんか | culture | 05 |
+| 2 | 後 | あと | (has 後 = after, behind) | 02 |
+| 3 | 乗り物 | のりもの | vehicle | 06 |
+| 4 | 選ぶ | えらぶ | choose | 06 |
+| 5 | 運転 | うんてん | driving | 06 |
+| 6 | 起きる | おきる | get up | 06 |
+| 7 | 午後 | ごご | p.m. | 02 |
+| 8 | 旅行 | りょこう | trip | 01 |
+| 9 | 今年 | ことし | (has 今 = now) | 02 |
+| 10 | 薬 | くすり | (has 薬 = drug) | 05 |
+| 11 | 確認 | かくにん | confirmation | 03 |
+| 12 | 住む | すむ | live | 06 |
+| 13 | 持って来る | もってくる | bring | 03 |
+| 14 | 乗る | のる | get on, ride | 06 |
+| 15 | 食事 | しょくじ | meal | 01 |
+| 16 | 働く | はたらく | work | 06 |
+| 17 | 参加 | さんか | participation | 03 |
+| 18 | お客さん | おきゃくさん | customer | 05 |
+| 19 | 洗濯 | せんたく | laundry | 06 |
+| 20 | 毎日 | まいにち | every day | 01 |
 
 </details>
 
