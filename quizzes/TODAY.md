@@ -1,4 +1,4 @@
-# Daily kanji quiz - 2027-01-01
+# Daily kanji quiz - 2027-01-02
 
 N3 is done - this quiz keeps the kanji alive for N2.
 
@@ -6,54 +6,54 @@ Pool: 244 words from 6 batches. Say each answer **aloud** before opening the ans
 
 ## A. Read it (write the hiragana)
 
-1. お客さん
-2. 毎日
-3. 帰る
-4. 重要
-5. 大学
-6. 外国
-7. 朝ご飯
-8. 多い
-9. 必要
-10. 散歩
-11. 閉まる
-12. 知る
+1. 多い
+2. 送る
+3. 使う
+4. 特に
+5. 続く
+6. お知らせ
+7. 持つ
+8. 必要
+9. 集合
+10. 働く
+11. 電車
+12. 申し込み
 
 ## B. Which word? (meaning + reading -> picture the kanji)
 
-13. wake someone - おこす
-14. taste - あじ
-15. easy - かんたん
-16. experience - けいけん
-17. caution - ちゅうい
-18. book - ほん
-19. exam - しけん
-20. classroom - きょうしつ
+13. go home - かえる
+14. last - さいご
+15. address - じゅうしょ
+16. wear - きる
+17. explanation - せつめい
+18. wake someone - おこす
+19. use - りよう
+20. weather - てんき
 
 <details><summary>Answers</summary>
 
 | # | Word | Reading | Meaning | Batch |
 |---|---|---|---|---|
-| 1 | お客さん | おきゃくさん | customer | 05 |
-| 2 | 毎日 | まいにち | every day | 01 |
-| 3 | 帰る | かえる | go home | 06 |
-| 4 | 重要 | じゅうよう | important | 04 |
-| 5 | 大学 | だいがく | university | 01 |
-| 6 | 外国 | がいこく | (has 外 = outside) | 02 |
-| 7 | 朝ご飯 | あさごはん | (has 朝 = morning) | 02 |
-| 8 | 多い | おおい | (has 多 = many) | 04 |
-| 9 | 必要 | ひつよう | necessary | 03 |
-| 10 | 散歩 | さんぽ | stroll | 06 |
-| 11 | 閉まる | しまる | (has 閉 = close) | 03 |
-| 12 | 知る | しる | (has 知 = know) | 03 |
-| 13 | 起こす | おこす | wake someone | 06 |
-| 14 | 味 | あじ | taste | 01 |
-| 15 | 簡単 | かんたん | easy | 04 |
-| 16 | 経験 | けいけん | experience | 05 |
-| 17 | 注意 | ちゅうい | caution | 03 |
-| 18 | 本 | ほん | book | 01 |
-| 19 | 試験 | しけん | exam | 05 |
-| 20 | 教室 | きょうしつ | classroom | 05 |
+| 1 | 多い | おおい | (has 多 = many) | 04 |
+| 2 | 送る | おくる | (has 送 = send) | 03 |
+| 3 | 使う | つかう | (has 使 = use) | 03 |
+| 4 | 特に | とくに | especially | 04 |
+| 5 | 続く | つづく | continue | 06 |
+| 6 | お知らせ | おしらせ | notice | 03 |
+| 7 | 持つ | もつ | (has 持 = hold) | 03 |
+| 8 | 必要 | ひつよう | necessary | 03 |
+| 9 | 集合 | しゅうごう | meeting up | 06 |
+| 10 | 働く | はたらく | work | 06 |
+| 11 | 電車 | でんしゃ | train | 01 |
+| 12 | 申し込み | もうしこみ | application | 03 |
+| 13 | 帰る | かえる | go home | 06 |
+| 14 | 最後 | さいご | last | 02 |
+| 15 | 住所 | じゅうしょ | address | 06 |
+| 16 | 着る | きる | wear | 06 |
+| 17 | 説明 | せつめい | explanation | 04 |
+| 18 | 起こす | おこす | wake someone | 06 |
+| 19 | 利用 | りよう | use | 04 |
+| 20 | 天気 | てんき | weather | 01 |
 
 </details>
 
